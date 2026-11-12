@@ -14,11 +14,13 @@ Conventions for the topic and piece entries below.
 |---|---|---|---|
 | `topic` | piece | yes | the top-level folder name |
 | `status` | piece | yes | see *Statuses* |
+| `todo` | piece | no | an important action or note on the piece (can apply to any status, including cancelled ones) |
 | `summary` | topic, piece | yes, except for `planned` status | 1–2 sentences: what the topic is about, or the main thesis of the piece |
 | `start_date` | topic, piece | yes | the date of the first commit with the folder name |
 | `dump_date` | piece | for `dumped` and later, if there was a dump | the day the dump was written |
 | `draft_date`, `written_date`, `ready_date` | piece | no | the day the status was reached |
-| `publication_date`, `publication_url` | piece | for `published` | the publication date and address |
+| `publication_date`, `publication_url` | piece | for `published` (optional for `published@*`) | the publication date and address |
+| `publication_title` | piece | for `published` (optional for `published@*`) | the title as published; for several URLs, the titles in the same order, separated by `; ` |
 | `variant_of` | piece | no (yes for a version in another channel) | the original piece's folder |
 | `target_date` | piece | no | the planned publication date |
 
@@ -26,7 +28,7 @@ A date is set when its status is reached and never changes afterwards.
 
 ### Statuses
 
-The status only grows.
+The status only grows along the main pipeline. Pieces published in external channels (`published@*`) or discontinued (`cancelled_*`) exit the active article pipeline.
 
 | Status | When |
 |---|---|
@@ -35,7 +37,11 @@ The status only grows.
 | `drafted` | `n_draft.mkd` exists |
 | `written` | section files exist, none with a `🤖 AI wrote` or `➕ Must add` callout |
 | `ready` | the piece went through the AI edit (`improve4content`) or the feedback revision (`review4content`), and the human said it is ready; a built file in `dist/` does not matter |
-| `published` | published; `publication_date` and `publication_url` are set |
+| `published` | published; `publication_date`, `publication_url` and `publication_title` are set |
+| `published@<channel>` | published in an external channel (e.g. `published@tg` for Telegram posts); `publication_*` properties are optional |
+| `cancelled_plan` | abandoned at the planned stage |
+| `cancelled_dump` | abandoned after the braindump |
+| `cancelled_draft` | abandoned after drafting |
 
 ## Topics
 

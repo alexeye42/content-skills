@@ -1,7 +1,7 @@
 ---
 trigger: model_decision
 description: Per-type rules for long-form articles. Use when writing or editing an article or its section *.md files.
-globs: ["**/*.md"]
+globs: "**/*.md"
 ---
 
 # Article Rules

@@ -1,7 +1,7 @@
 ---
 trigger: model_decision
 description: How to resolve the audience, the channel, and the target language of a piece. Read before research, planning, drafting, and editing; the audience and channel data live in profile/audience.md.
-globs: ["**/*.md", "**/*.mkd"]
+globs: "**/*.md, **/*.mkd"
 ---
 
 # Audience Rules

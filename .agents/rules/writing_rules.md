@@ -1,7 +1,7 @@
 ---
 trigger: model_decision
 description: General writing quality for any content — apply when writing, rewriting, translating, or editing prose. See writing_antipatterns.md for the marker checklist.
-globs: ["**/*.md", "**/*.mkd"]
+globs: "**/*.md, **/*.mkd"
 ---
 
 # Writing Rules

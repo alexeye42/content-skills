@@ -47,7 +47,7 @@ and storing your answers, `git-commit-flow` for commit automation, and
 `sync-4content`, which keeps an optional content base `CONTENT.md` in step with your
 files (it does nothing until you create one: copy
 `.agents/skills/sync-4content/references/CONTENT-template.md` to the root as `CONTENT.md`). How the skills fit together, in
-diagrams: `.agents/skills-doc/README.md`. Prompt words, 
+diagrams: `.agents/skill-docs/4content/README.md`. Prompt words,
 the markup notation, commands, and example sessions: `.agents/skills/go4content/README.md`.
 
 ## Example article
@@ -130,7 +130,7 @@ Create a folder, put `n_dump.mkd` or `n_draft.mkd` in it, and say `/go4content <
 
 ```
 .agents/skills/            15 *4content skills + qna-manager (scripts/ and references/ inside)
-.agents/skills-doc/        diagrams of the skill system, one file each
+.agents/skill-docs/4content/  diagrams of the article workflow
 .agents/rules/             9 rule files + profile/ (audience.md, editorial.md)
 000-examples/              a finished article as a sample: outline and section files
 scripts/                   setup-claude.sh / .cmd / .ps1

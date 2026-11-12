@@ -1,6 +1,5 @@
 ---
-trigger: always
-globs: ["**/*"]
+trigger: always_on
 ---
 
 # Project Rules
@@ -20,7 +19,7 @@ These rules describe the entire project.
 # Content base
 `CONTENT.md` in the project root, if it exists, lists the topics and the pieces with their statuses and dates; its format is its own `## Properties` section.
 - The entries follow the files through `sync-4content`, which the `*4content` skills run themselves.
-- `ready` and `published` come only from the human: when they say in any session that a piece is ready or published, set the entry's `status` and `ready_date` (or `publication_date` and `publication_url`; ask for the URL if it is missing) per `## Properties`.
+- `ready` and `published` (including `published@<channel>`) come only from the human: when they say in any session that a piece is ready or published, set the entry's `status` and `ready_date` (or `publication_date`, `publication_url` and `publication_title`; ask for the URL if it is missing, take the title from the piece's title heading unless the human gives another one; for `published@*` statuses these properties are optional) per `## Properties`.
 
 # Building an article
 "Build the article" means assembling the piece's section files into one file by running, from the project root:

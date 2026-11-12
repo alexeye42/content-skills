@@ -1,6 +1,6 @@
 ---
 name: create-outline-4content
-description: Build the outline (n_outline.mkd) of an article from a braindump (n_dump.mkd) or a rough draft of notes, and get the human's approval at the outline gate before sections are written. Use when the prompt says "build the outline" / "outline the dump" / "outline the draft"; also invoked by go4content. Not for book chapters (create-outline-4book).
+description: Build the outline (n_outline.mkd) of an article from a braindump (n_dump.mkd) or a rough draft of notes, and get the human's approval at the outline gate before sections are written. Use when the prompt says "build the outline" / "outline the dump" / "outline the draft"; also invoked by go4content.
 ---
 
 # Create Outline (4content)

@@ -1,6 +1,6 @@
 # How the content skills fit together
 
-Diagrams of the `*4content` skill system, one per file. They render on GitHub; in an
+Diagrams of the `*4content` article skill system, one per file. They render on GitHub; in an
 IDE preview you may need a mermaid extension.
 
 Read them top-down — each level answers its own question:

@@ -1,7 +1,7 @@
 ---
 trigger: model_decision
 description: Checklist of neurotext markers for English content. Use together with writing_rules.md when writing or editing prose.
-globs: ["**/*.md", "**/*.mkd"]
+globs: "**/*.md, **/*.mkd"
 ---
 
 # Writing Antipatterns (neurotext markers)

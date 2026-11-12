@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: Use it if asked to do something with the outline of an article (not a book chapter — that is `book_outline_rules.md`); a piece folder `*.*-*` or `*_outline.mkd` file may be referenced to denote the outline.
+description: Use it if asked to do something with the outline of an article; a piece folder `*.*-*` or `*_outline.mkd` file may be referenced to denote the outline.
 ---
 
 # Outline Rules
